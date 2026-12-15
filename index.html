@@ -1,43 +1,46 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <title>KACPER.SPACE</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0a0a0a">
+<meta name="description" content="Kacper Bazan — Propulsion &amp; Hardware Engineer"><title>Kacper Bazan</title>
+<link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
 </head>
-
 <body>
-    <div class="container">
-        <!-- Main row split into left & right halves -->
-        <div class="main-row">
-            <!-- Left Section: Square Picture (pinned to the center line, right-aligned) -->
-            <div class="left-section">
-                <!-- Replace "profile.jpg" with your actual image path -->
-                <img src="profile_small.jpg" alt="My Photo" class="profile-pic">
-            </div>
-
-            <!-- Right Section: 2×3 Grid of Buttons (pinned to the center line, left-aligned) -->
-            <div class="right-section">
-                <div class="links">
-                    <!-- Replace # with real URLs/pages -->
-                    <a href="./projects">Projects</a>
-                    <a href="about_me.html">About Me</a>
-                    <a href="contact.html">Contact</a>
-                    <a href="#">Resume</a>
-                    <a href="websites.html">Websites</a>
-                    <a href="./quotes">Quotes</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Big Title Below -->
-        <h1 class="website-title">KACPER BAZAN</h1>
-
-        <!-- Smaller text underneath the big title -->
-        <p class="subtitle">I build rockets and stuff.</p>
-
-    </div>
+<a class="skip-link" href="#work">Skip to projects</a>
+<main>
+<section class="intro" aria-label="About Kacper Bazan">
+<header class="profile-header">
+<div class="profile-identity"><h1>Kacper Bazan</h1><p class="role">Propulsion &amp; Hardware Engineer</p></div>
+<nav class="contact-links" aria-label="About, contact, and resume">
+<a data-contact="about" role="link" aria-disabled="true" title="Coming soon">About<span aria-hidden="true">↗</span></a>
+<a data-contact="linkedin" href="https://www.linkedin.com/in/kacper-bazan/">LinkedIn<span aria-hidden="true">↗</span></a>
+<a data-contact="resume" role="link" aria-disabled="true" title="Link coming soon">Resume<span aria-hidden="true">↗</span></a>
+<a data-contact="youtube" role="link" aria-disabled="true" title="Link coming soon">YouTube<span aria-hidden="true">↗</span></a>
+<a data-contact="x" href="https://x.com/thats_kap_">X<span aria-hidden="true">↗</span></a>
+<a data-contact="email" href="mailto:bazankacper25@gmail.com">Email<span aria-hidden="true">↗</span></a>
+</nav>
+</header>
+<div class="bio">
+<p>I build rockets.</p>
+<p>I am currently at <a href="https://shield.ai/">Shield</a> designing the fuel system for <a href="https://shield.ai/x-bat/">X-BAT</a>, the world's first autonomous VTOL fighter jet.</p>
+<p>In March 2025, I helped launch <a href="icarus.html" data-project="icarus">Icarus</a> as project director. I led the <a href="https://burpg.org/">team</a>, built hardware, and figured out testing and launch logistics. Icarus reached 13,000 feet and, at the time of launch, was the highest thrust collegiate liquid rocket ever flown.</p>
+</div>
+</section><section class="gallery" id="work" aria-label="Projects">
+<div class="gallery-grid">
+<a class="tile tile-icarus" href="icarus.html" data-project="icarus" aria-label="Explore Icarus">
+<img draggable="false" src="icarus.jpg" alt="Icarus lifting off beside its launch tower, with a red nose cone and a bright exhaust plume." decoding="async">
+<div class="project-reveal" aria-hidden="true">
+<h3>Icarus</h3>
+<p>17 feet tall. 13,000 foot apogee. 2,250 pounds of thrust. At launch, Icarus was the most powerful collegiate liquid rocket ever flown.</p>
+</div>
+</a>
+<div class="tile tile-tunes">
+<span class="placeholder-title">Tuesday Tunes</span><span class="placeholder-note">Work In Progress</span>
+</div>
+<div class="tile tile-pogo">
+<span class="placeholder-title">Pogo</span><span class="placeholder-note">Work In Progress</span>
+</div>
+</div>
+</section></main>
 </body>
-
 </html>
